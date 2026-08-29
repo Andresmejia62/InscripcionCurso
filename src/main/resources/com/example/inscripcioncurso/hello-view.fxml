@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.collections.FXCollections?>
+<?import java.lang.String?>
+<VBox id="#1C941C" alignment="CENTER" prefHeight="794.0" prefWidth="654.0" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.inscripcioncurso.HelloController">
+  <padding>
+    <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+  </padding>
+   <Label text="Inscripcion a Curso Extracurricular" textAlignment="CENTER" textFill="#1128d7" underline="true">
+      <font>
+         <Font name="System Bold" size="23.0" />
+      </font>
+   </Label>
+   <Label text="Complete la informacion para registrar al estudiante.">
+      <font>
+         <Font size="12.0" />
+      </font>
+   </Label>
+   <GridPane>
+     <columnConstraints>
+       <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+       <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+     </columnConstraints>
+     <rowConstraints>
+       <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+       <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+       <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+     </rowConstraints>
+      <children>
+         <Label text="Nombre del estudiante" />
+         <TextField fx:id="txtNombre" promptText="Ingrese el nombre" GridPane.columnIndex="1" />
+         <ComboBox fx:id="cbCurso" prefHeight="26.0" prefWidth="191.0" promptText="Seleccione el curso " GridPane.columnIndex="1" GridPane.rowIndex="1">
+        <items>
+
+          <FXCollections fx:factory="observableArrayList">
+            <String fx:value="Programacion" />
+            <String fx:value="Intelligencia Artifical" />
+            <String fx:value="Redes" />
+          </FXCollections>
+
+        </items>
+        </ComboBox>
+
+         <Label fx:id="lblCurso" text="Curso" GridPane.rowIndex="1" />
+      </children>
+   </GridPane>
+   <Separator prefWidth="200.0" />
+   <Label text="Temas de interfaz">
+      <font>
+         <Font name="System Bold" size="14.0" />
+      </font>
+   </Label>
+   <Label layoutX="93.0" layoutY="115.0" text="Puede seleccionar uno o varios temas">
+      <font>
+         <Font size="10.0" />
+      </font>
+      <VBox.margin>
+         <Insets bottom="-15.0" top="-5.0" />
+      </VBox.margin>
+   </Label>
+   <ListView fx:id="lstTemas" prefHeight="52.0" prefWidth="614.0">
+      <items>
+        <FXCollections fx:factory="observableArrayList">
+          <String fx:value="Programacion" />
+          <String fx:value="Intelligencia Artifical" />
+          <String fx:value="Redes" />
+        </FXCollections>
+      </items>
+   </ListView>
+
+   <Label layoutX="190.0" layoutY="441.0" text="Servicios Adicionales:">
+      <font>
+         <Font name="System Bold" size="14.0" />
+      </font>
+   </Label>
+   <CheckBox fx:id="btMaterial" mnemonicParsing="false" text="Incluir material digital" />
+   <CheckBox fx:id="btCertificado" layoutX="183.0" layoutY="499.0" mnemonicParsing="false" text="Solicitar certificado" />
+   <CheckBox fx:id="btNotificaciones" layoutX="183.0" layoutY="517.0" mnemonicParsing="false" text="Recibir notificaciones por correo" />
+   <Separator layoutX="30.0" layoutY="230.0" prefWidth="200.0" />
+
+  <Label fx:id="welcomeText" />
+   <Label layoutX="144.0" layoutY="219.0" text="Modalidad:">
+      <font>
+         <Font name="System Bold" size="14.0" />
+      </font>
+      <VBox.margin>
+         <Insets bottom="10.0" top="-30.0" />
+      </VBox.margin>
+   </Label>
+   <GridPane prefHeight="39.0" prefWidth="355.0">
+     <columnConstraints>
+       <ColumnConstraints hgrow="SOMETIMES" maxWidth="168.0" minWidth="10.0" prefWidth="89.0" />
+       <ColumnConstraints hgrow="SOMETIMES" maxWidth="187.0" minWidth="10.0" prefWidth="75.0" />
+         <ColumnConstraints hgrow="SOMETIMES" maxWidth="219.0" minWidth="10.0" prefWidth="216.0" />
+     </columnConstraints>
+     <rowConstraints>
+       <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+       <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+       <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+     </rowConstraints>
+      <children>
+         <CheckBox fx:id="CkPresencial" mnemonicParsing="false" text="Presencial" />
+         <CheckBox fx:id="CkVirtual" mnemonicParsing="false" text="Virtual" GridPane.columnIndex="1" />
+         <CheckBox fx:id="CkHibrida" mnemonicParsing="false" text="Hibrida" GridPane.columnIndex="2" />
+      </children>
+      <VBox.margin>
+         <Insets top="-10.0" />
+      </VBox.margin>
+   </GridPane>
+   <Button fx:id="btRegistrar" mnemonicParsing="false" styleClass="#1C941C" text="Registrar inscripcion">
+      <VBox.margin>
+         <Insets top="-10.0" />
+      </VBox.margin>
+   </Button>
+   <TextArea prefHeight="60.0" prefWidth="614.0" />
+</VBox>
